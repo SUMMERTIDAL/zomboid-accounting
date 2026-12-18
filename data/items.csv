@@ -1,0 +1,15 @@
+ID,Name,Type,Condition,Amount
+1,Hammer,Tool,Mint,10
+2,Nails,Fasteners,Good,450
+2,Nails,Fasteners,Bad,100
+3,Canned Beans,Food,Good,120
+3,Canned Beans,Food,Average,40
+4,Bottled Water,Drink,Mint,200
+4,Bottled Water,Drink,Average,60
+5,Bandages,Medicine,Mint,75
+5,Bandages,Medicine,Bad,5
+6,Crowbar,Tool,Good,4
+7,Flashlight,Tool,Average,12
+7,Flashlight,Tool,Bad,3
+8,Batteries AA,Electronics,Good,90
+9,"Rope, 10m",Tool,Good,15
